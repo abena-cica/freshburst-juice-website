@@ -31,7 +31,7 @@ export default function HeroSection() {
 
           </span>
 
-          <h1 className="text-4xl md:text-7xl font-black text-white leading-tight mt-6">
+          <h1 className="text-3xl md:text-7xl font-black text-white leading-tight mt-6 break-words">
 
             Freshness In
             <span className="text-green-400"> Every Sip</span>
@@ -78,7 +78,7 @@ export default function HeroSection() {
           className="relative flex justify-start"
         >
 
-          <div className="relative w-[420px] h-[450px] md:w-[600px] md:h-[650px] group -mt-10 md:mt-0">
+          <div className="relative w-full max-w-[300px] h-[380px] md:max-w-[600px] md:h-[650px] mx-auto group mt-8 md:mt-0">
             <Image
               src="/Images/hero/varoiusjuices_vera.jpeg"
               alt="Fresh Juice"
