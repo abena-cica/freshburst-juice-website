@@ -17,7 +17,7 @@ export default function HeroSection() {
 
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-orange-500/20 blur-[150px]" />
 
-      <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center min-h-screen">
+      <div className="max-w-7xl mx-auto px-3 grid md:grid-cols-2 gap-16 items-center min-h-screen">
 
         {/* LEFT CONTENT */}
         <motion.div
@@ -39,7 +39,7 @@ export default function HeroSection() {
 
           </h1>
 
-          <p className="text-gray-300 text-lg mt-6 leading-relaxed max-w-xl">
+          <p className="text-gray-300 text-lg mt-6 leading-relaxed max-w-xl pl-2">
 
             Refresh your body with our delicious natural fruit juice blends.
             Made from fresh ingredients and packed with nutrients to energize your day.
@@ -76,7 +76,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1 }}
-          className="relative flex justify-center"
+          className="relative flex justify-start"
         >
 
           <div className="relative w-[420px] h-[550px] md:w-[600px] md:h-[650px] group">
