@@ -8,22 +8,21 @@ export default function HeroSection() {
   return (
 
     <section
-      id="home"
-      className="relative min-h-screen bg-[#0F172A] overflow-hidden pt-32">
-    
-
+  id="home"
+  className="relative min-h-[85vh] md:min-h-screen bg-[#0F172A] overflow-hidden pt-32"
+>
       {/* Background Glow */}
       <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-green-500/20 blur-[150px]" />
 
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-orange-500/20 blur-[150px]" />
 
-      <div className="max-w-7xl mx-auto px-3 grid md:grid-cols-2 gap-16 items-center min-h-screen">
-
+      <div className="max-w-7xl mx-auto px-4 md:px-6 grid md:grid-cols-2 gap-10 md:gap-16 items-center min-h-[85vh] md:min-h-screen">
         {/* LEFT CONTENT */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
+          className="text-center md:text-left"
         >
 
           <span className="bg-green-500/20 text-green-400 px-4 py-2 rounded-full text-sm font-semibold">
@@ -32,18 +31,18 @@ export default function HeroSection() {
 
           </span>
 
-          <h1 className="text-5xl md:text-7xl font-black text-white leading-tight mt-6">
+          <h1 className="text-4xl md:text-7xl font-black text-white leading-tight mt-6">
 
             Freshness In
             <span className="text-green-400"> Every Sip</span>
 
           </h1>
 
-          <p className="text-gray-300 text-lg mt-6 leading-relaxed max-w-xl pl-2">
+          <p className="text-gray-300 text-base md:text-lg mt-6 leading-relaxed max-w-lg">
 
             Refresh your body with our delicious natural fruit juice blends.
-            Made from fresh ingredients and packed with nutrients to energize your day.
-
+            Made from fresh ingredients and packed with nutrients to energize 
+            your day.
           </p>
 
           {/* Buttons */}
@@ -79,7 +78,7 @@ export default function HeroSection() {
           className="relative flex justify-start"
         >
 
-          <div className="relative w-[420px] h-[550px] md:w-[600px] md:h-[650px] group">
+          <div className="relative w-[420px] h-[450px] md:w-[600px] md:h-[650px] group -mt-10 md:mt-0">
             <Image
               src="/Images/hero/varoiusjuices_vera.jpeg"
               alt="Fresh Juice"
