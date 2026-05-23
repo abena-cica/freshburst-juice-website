@@ -26,7 +26,7 @@ export default function AboutSection() {
           <div className="relative h-[500px] rounded-[40px] overflow-hidden border border-white/10">
 
             <Image
-              src="/Images/hero/fruit juicesss.jpeg"
+              src="/Images/hero/varoiusjuices_vera.jpeg"
               alt="Fresh Juices"
               fill
               className="object-cover"
@@ -52,7 +52,7 @@ export default function AboutSection() {
 
   <span className="inline-block bg-green-500/20 text-green-400 px-10 py-5 rounded-full text-3xl font-extrabold shadow-lg shadow-green-500/20 text-center">
 
-    About FreshBurst
+    About TerraVee
 
   </span>
 
@@ -66,7 +66,7 @@ export default function AboutSection() {
 
           <p className="text-gray-300 text-lg leading-relaxed mt-8">
 
-            At FreshBurst, we believe wellness starts with what you drink.
+            At TerraVee, we believe wellness starts with what you drink.
             Our juices are carefully handcrafted using fresh fruits and vegetables,
             blended daily to deliver natural taste, nutrients, and energy.
 

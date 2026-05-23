@@ -22,7 +22,7 @@ export default function Footer() {
 
                 <Image
                   src="/Images/logo/loggo.jpeg"
-                  alt="FreshBurst Logo"
+                  alt="TerraVee Logo"
                   fill
                   className="object-cover rounded-full"
                 />
@@ -32,7 +32,7 @@ export default function Footer() {
               <div>
 
                 <h2 className="text-3xl font-black text-white">
-                  FreshBurst
+                  TerraVee
                 </h2>
 
                 <p className="text-green-400">
@@ -43,12 +43,11 @@ export default function Footer() {
 
             </div>
 
-            <p className="text-gray-400 leading-relaxed mt-8 max-w-md">
+              <p className="text-gray-400 leading-relaxed mt-8 max-w-md">
+  Premium cold-pressed juices made from fresh fruits,
+  vegetables, and natural ingredients for healthier living.
+</p>
 
-              Refreshing your lifestyle with premium handcrafted natural juices
-              made from fresh fruits and vegetables.
-
-            </p>
 
           </div>
 
@@ -91,15 +90,15 @@ export default function Footer() {
             <div className="space-y-5 text-gray-400 text-lg">
 
               <p>
-                WhatsApp: +233 534 020 740
+                WhatsApp: +233 506021471
               </p>
 
               <p>
-                Instagram: @freshburstjuice
+                Instagram: @terraveejuices
               </p>
 
               <p>
-                Email: hello@freshburst.com
+                Email: hello@terravee.com
               </p>
 
             </div>
@@ -111,7 +110,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="border-t border-white/10 mt-16 pt-8 text-center text-gray-500">
 
-          © 2026 FreshBurst. All rights reserved.
+          © 2026 TerraVee. All rights reserved.
 
         </div>
 

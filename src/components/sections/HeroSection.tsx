@@ -79,13 +79,13 @@ export default function HeroSection() {
           className="relative flex justify-center"
         >
 
-          <div  className="relative w-[350px] h-[550px] md:w-[450px] md:h-[650px] group">
+          <div className="relative w-[420px] h-[550px] md:w-[600px] md:h-[650px] group">
             <Image
-              src="/Images/hero/fruit juicesss.jpeg"
+              src="/Images/hero/varoiusjuices_vera.jpeg"
               alt="Fresh Juice"
               fill
               priority
-              className="object-cover rounded-[40px] shadow-2xl group-hover:scale-105 transition duration-700"
+             className="object-contain rounded-[40px] shadow-2xl group-hover:scale-105 transition duration-700"
             />
 
           <div className="absolute inset-0 rounded-[40px] bg-green-500/10 blur-3xl -z-10 scale-110" /></div>

@@ -15,14 +15,14 @@ const testimonials = [
     id: 2,
     name: "Kwame Asante",
     review:
-      "FreshBurst has completely changed my morning routine. Healthy, refreshing, and beautifully packaged.",
+      "TerraVee has completely changed my morning routine. Healthy, refreshing, and beautifully packaged.",
   },
 
   {
     id: 3,
     name: "Nana Adwoa",
     review:
-      "The Berry Blend is my favorite. You can truly taste the freshness and premium quality.",
+      "The Caropine is my favorite. You can truly taste the freshness and premium quality.",
   },
 ];
 

@@ -3,10 +3,10 @@
 import { MessageCircle } from "lucide-react";
 
 export default function FloatingWhatsApp() {
-  const phoneNumber = "233534020740";;
+  const phoneNumber = "233506021471";;
 
   const message =
-    "Hello FreshBurst Juices! 🍹 I would like to make an order.";
+    "Hello TeraVee Juices! 🍹 I would like to make an order.";
 
   const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
     message

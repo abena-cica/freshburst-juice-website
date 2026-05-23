@@ -73,7 +73,7 @@ export default function CartDrawer() {
                   src={item.product.image}
                   alt={item.product.name}
                   fill
-                  className="object-cover"
+                  className="object-contain"
                 />
 
               </div>
@@ -156,8 +156,8 @@ export default function CartDrawer() {
             </div>
 
             <a
-              href={`https://wa.me/233534020740?text=${encodeURIComponent(
-                `Hello FreshBurst Juices! 
+              href={`https://wa.me/233506021471?text=${encodeURIComponent(
+                `Hello TeraVee Juices! 
 
 I would like to place an order:
 

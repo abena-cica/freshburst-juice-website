@@ -23,7 +23,7 @@ export default function Navbar() {
           />
 
           <h1 className="text-white font-extrabold text-2xl">
-            Juice<span className="text-orange-400">Bar</span>
+            Terra<span className="text-orange-400">Vee</span>
           </h1>
 
         </div>
